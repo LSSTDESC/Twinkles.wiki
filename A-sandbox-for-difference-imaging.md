@@ -17,6 +17,7 @@
    * cd ..
 * setup obs_lsstSim 
    * setup -k -r obs_lsstSim
+* setup -m none -r and_files astrometry_net_data
 
 ## get images from cookbook + astrometry (gri_dat_tar.gz) + processed
 * data are copied on /sps/lsst/data/twinkles
