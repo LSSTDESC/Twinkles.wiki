@@ -53,6 +53,7 @@ Accounts are required from options #2 and #3
   
 $PIPE_TASKS_DIR/bin/imageDifferenceWinter2013.py  output_data --id visit=840 filter=r raft=2,2 sensor=1,1 --templateId visit=840  --clobber-config
 
+![](https://github.com/DarkEnergyScienceCollaboration/Twinkles/blob/master/doc/v840.jpeg)
 ## run image difference on twinkles images
   
 $PIPE_TASKS_DIR/bin/imageDifferenceWinter2013.py  output_data_tw --id visit=490132 filter=r raft=2,2 sensor=1,1 --templateId visit=495735  --clobber-config
