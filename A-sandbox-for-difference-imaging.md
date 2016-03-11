@@ -17,7 +17,11 @@
 * setup obs_lsstSim 
    * setup -k -r obs_lsstSim
 
-## get images from cookbook + landfills (gri_dat_tar.gz)
+## get images from cookbook + astrometry (gri_dat_tar.gz) + processed
+
+* curl
+* processEimage.py input_data/ --id visit=840..879 --output output_data
+
 ## get images from twinkles 
 
 ## run image difference on Simon's cookbook images
