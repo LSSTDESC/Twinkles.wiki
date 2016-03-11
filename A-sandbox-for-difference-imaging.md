@@ -5,8 +5,8 @@
 * get images from twinkles
  
 * Installation at Lyon:
- - setups (to be done for each new session)
-   - export LSSTSW=/sps/lsst/Library/new/lsstsw
+* * setups (to be done for each new session)
+   * * *  export LSSTSW=/sps/lsst/Library/new/lsstsw
    - export EUPS_PATH=$LSSTSW/stack
    - source $LSSTSW/bin/setup.sh
    - export PATH=/opt/rh/devtoolset-3/root/usr/bin:${PATH}
