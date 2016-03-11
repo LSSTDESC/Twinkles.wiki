@@ -20,8 +20,8 @@
 
 ## get images from cookbook + astrometry (gri_dat_tar.gz) + processed
 * data are copied on /sps/lsst/data/twinkles
-* to copy the .tar file directly from the https address 
-** curl 
+* to copy the .tar file directly from the https address on a file "name"
+   * curl "address" "name" 
 * processEimage.py input_data/ --id visit=840..879 --output output_data
 
 ## get images from twinkles 
