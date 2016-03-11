@@ -26,13 +26,13 @@
 
 ## get images from twinkles 
 * The Twinkles Run1 images are available through 3 mechanisms:
-1. SLAC Data Catalog
-http://srs.slac.stanford.edu/DataCatalog/?folder=14603345
-Click through LSST-DESC->Twinkles->Twinkles-phoSimII->singleVisit
-2. NERSC in
-/global/homes/t/tony_j/Twinkles/985visits
-3. On SLAC machines at
-/nfs/farm/g/lsst/u1/users/tonyj/Twinkles/run1/985visits/
+  1. SLAC Data Catalog
+    http://srs.slac.stanford.edu/DataCatalog/?folder=14603345
+  Click through LSST-DESC->Twinkles->Twinkles-phoSimII->singleVisit
+  2. NERSC in
+    /global/homes/t/tony_j/Twinkles/985visits
+  3. On SLAC machines at
+    /nfs/farm/g/lsst/u1/users/tonyj/Twinkles/run1/985visits/
 
 Accounts are required from options #2 and #3
 
