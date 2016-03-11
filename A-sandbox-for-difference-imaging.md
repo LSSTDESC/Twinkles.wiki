@@ -1,8 +1,8 @@
 # starting point : redo at lyon + Michael laptop the image difference test
 
-* have lsstsw + obs_lsstsim (see cookbook)
-* get images from cookbook + landfills (gri_dat_tar.gz)
-* get images from twinkles
+## have lsstsw + obs_lsstsim (see cookbook)
+## get images from cookbook + landfills (gri_dat_tar.gz)
+## get images from twinkles
  
 * Installation at Lyon:
 * setups (to be done for each new session)
@@ -20,7 +20,7 @@
    * setup -k -r obs_lsstSim
  
 
-* run image difference on Simon's cookbook images
+## run image difference on Simon's cookbook images
   
 $PIPE_TASKS_DIR/bin/imageDifferenceWinter2013.py  output_data --id visit=840 filter=r raft=2,2 sensor=1,1 --templateId visit=870  --clobber-config
 
