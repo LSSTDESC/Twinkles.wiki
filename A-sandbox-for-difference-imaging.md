@@ -19,3 +19,9 @@
 * setup obs_lsstSim 
    * setup -k -r obs_lsstSim
  
+
+* run image difference on Simon's cookbook images
+  
+$PIPE_TASKS_DIR/bin/imageDifferenceWinter2013.py  output_data --id visit=840 filter=r raft=2,2 sensor=1,1 --templateId visit=870  --clobber-config
+
+ 
