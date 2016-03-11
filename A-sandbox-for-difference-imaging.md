@@ -44,11 +44,17 @@ then run
  
   ingestImages.py images/ images/\*.fits eimages/\*.fits --mode link --output input_data_tw
 
+  processEimage.py input_data_tw/ --id visit= 490132..495735 --output output_data_tw
+
 
 Accounts are required from options #2 and #3
 
 ## run image difference on Simon's cookbook images
   
 $PIPE_TASKS_DIR/bin/imageDifferenceWinter2013.py  output_data --id visit=840 filter=r raft=2,2 sensor=1,1 --templateId visit=840  --clobber-config
+
+## run image difference on twinkles images
+  
+$PIPE_TASKS_DIR/bin/imageDifferenceWinter2013.py  output_data_tw --id visit=490132 filter=r raft=2,2 sensor=1,1 --templateId visit=495735  --clobber-config
 
  
