@@ -2,7 +2,7 @@
 [serenity 100visits] imageDifferenceWinter2013.py output --id visit=840 filter=r raft=2,2 sensor=1,1 --templateId visit=870
 ```
 
-Didn't work for me because my I didn't have visits `840` and `870`.  I instead used
+Didn't work for me because my I didn't have visits `840` and `870`.  I instead used `195056` and `185870`
 
 ```
 [serenity 100visits] imageDifference.py  output --id visit=195056 filter=r raft=2,2 sensor=1,1 --templateId visit=185870 --clobber-config
@@ -32,3 +32,5 @@ Traceback (most recent call last):
     "which templates are built.")
 RuntimeError: doSelectSources=True and kernelSourcesFromRef=False,but template sources not available. Cannot match science sources with template sources. Run process* on data from which templates are built.
 ```
+
+Simon Krughoff suspects getCoaddTemplate is not returning sources.  MWV will investigate.
