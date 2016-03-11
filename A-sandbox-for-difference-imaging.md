@@ -23,7 +23,7 @@
 * data are copied on /sps/lsst/data/twinkles
 * to copy the .tar file directly from the https address on a file "name"
    * curl "address" "name" 
-* processEimage.py input_data/ --id visit=840..879 --output output_data
+* processEimage.py input_data/ --id visit=840..841 --output output_data
 
 ## get images from twinkles 
 * The Twinkles Run1 processed images are available through 2 mechanisms:
@@ -42,6 +42,6 @@ Accounts are required from options #2 and #3
 
 ## run image difference on Simon's cookbook images
   
-$PIPE_TASKS_DIR/bin/imageDifferenceWinter2013.py  output_data --id visit=840 filter=r raft=2,2 sensor=1,1 --templateId visit=870  --clobber-config
+$PIPE_TASKS_DIR/bin/imageDifferenceWinter2013.py  output_data --id visit=840 filter=r raft=2,2 sensor=1,1 --templateId visit=840  --clobber-config
 
  
