@@ -19,7 +19,7 @@
    * setup -k -r obs_lsstSim
 
 ## get images from cookbook + astrometry (gri_dat_tar.gz) + processed
-
+* data are copied on /sps/lsst/data/twinkles
 * curl
 * processEimage.py input_data/ --id visit=840..879 --output output_data
 
