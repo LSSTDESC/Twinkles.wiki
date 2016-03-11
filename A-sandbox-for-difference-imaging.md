@@ -37,6 +37,10 @@
     http://srs.slac.stanford.edu/DataCatalog/?folder=14603345  
   Click through LSST-DESC->Twinkles->Twinkles-phoSimII->singleVisit
 
+  put both e-images in images/ and eimages in eimages/, then run 
+ 
+  ingestImages.py images/ images/*.fits eimages/*.fits --mode link
+
 
 Accounts are required from options #2 and #3
 
