@@ -44,7 +44,7 @@ then run
  
   ingestImages.py images/ images/\*.fits eimages/\*.fits --mode link --output input_data_tw
 
-  processEimage.py input_data_tw/ --id visit= 490132..495735 --output output_data_tw
+  processEimage.py input_data_tw/ --id visit=490132..495735 --output output_data_tw
 
 
 Accounts are required from options #2 and #3
