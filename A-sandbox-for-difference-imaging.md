@@ -14,6 +14,7 @@
    * git checkout tickets/DM-4302
    * setup -k -r .
    * scons opt=3
+   * cd ..
 * setup obs_lsstSim 
    * setup -k -r obs_lsstSim
 
