@@ -32,8 +32,8 @@
     /nfs/farm/g/lsst/u1/users/tonyj/Twinkles/run1/985visits/
 
 * The PhoSim image are available through the 
-  1. SLAC Data Catalog
-    http://srs.slac.stanford.edu/DataCatalog/?folder=14603345
+  1. SLAC Data Catalog  
+    http://srs.slac.stanford.edu/DataCatalog/?folder=14603345  
   Click through LSST-DESC->Twinkles->Twinkles-phoSimII->singleVisit
 
 
