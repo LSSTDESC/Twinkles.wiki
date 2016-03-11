@@ -10,12 +10,12 @@
    * export EUPS_PATH=$LSSTSW/stack
    * source $LSSTSW/bin/setup.sh
    * export PATH=/opt/rh/devtoolset-3/root/usr/bin:${PATH}
- - get and compile obs_lsstSim (do this only once ... in theory...)
-   - git clone https://github.com/lsst/obs_lsstSim.git
-   - cd obs_lsstSim
-   - git checkout tickets/DM-4302
-   - setup -k -r .
-   - scons opt=3
- - setup obs_lsstSim 
-   - setup -k -r obs_lsstSim
+* get and compile obs_lsstSim (do this only once ... in theory...)
+   * git clone https://github.com/lsst/obs_lsstSim.git
+   * cd obs_lsstSim
+   * git checkout tickets/DM-4302
+   * setup -k -r .
+   * scons opt=3
+* setup obs_lsstSim 
+   * setup -k -r obs_lsstSim
  
