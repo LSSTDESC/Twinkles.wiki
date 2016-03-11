@@ -58,4 +58,6 @@ $PIPE_TASKS_DIR/bin/imageDifferenceWinter2013.py  output_data --id visit=840 fil
   
 $PIPE_TASKS_DIR/bin/imageDifferenceWinter2013.py  output_data_tw --id visit=490132 filter=r raft=2,2 sensor=1,1 --templateId visit=495735  --clobber-config
 
+![](https://github.com/DarkEnergyScienceCollaboration/Twinkles/blob/master/doc/v495735.jpeg)
+
  
