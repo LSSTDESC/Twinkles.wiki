@@ -26,9 +26,9 @@
 
 ## get images from twinkles 
 * The Twinkles Run1 processed images are available through 2 mechanisms:
-  1. NERSC in
+  1. NERSC in  
     /global/homes/t/tony_j/Twinkles/985visits
-  2. On SLAC machines at
+  2. On SLAC machines at  
     /nfs/farm/g/lsst/u1/users/tonyj/Twinkles/run1/985visits/
 
 * The PhoSim image are available through the 
