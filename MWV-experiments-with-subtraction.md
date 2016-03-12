@@ -2,7 +2,11 @@
 [serenity 100visits] imageDifferenceWinter2013.py output --id visit=840 filter=r raft=2,2 sensor=1,1 --templateId visit=870
 ```
 
-Didn't work for me because my I didn't have visits `840` and `870`.  I instead used `195056` and `185870`
+Didn't work for me because my I didn't have visits `840` and `870`.  
+
+Oh, right.  These visits, 840 and 870, were for the test run.  I'm running on the 100-visit subsample of the Run1.
+
+I instead used `195056` and `185870`
 
 ```
 [serenity 100visits] imageDifference.py  output --id visit=195056 filter=r raft=2,2 sensor=1,1 --templateId visit=185870 --clobber-config
@@ -34,3 +38,14 @@ RuntimeError: doSelectSources=True and kernelSourcesFromRef=False,but template s
 ```
 
 Simon Krughoff suspects getCoaddTemplate is not returning sources.  MWV will investigate.
+
+Simon says that one needs to re-target `getTemplate` to `GetCalexpAsTemplateTask`, which is one of the things `imageDifferenceWinter2013.py` does.
+https://github.com/DarkEnergyScienceCollaboration/Twinkles/issues/180
+
+Need to get the reference catalog, somewhat to my surprise.  I wouldn't have thought it necessary.
+
+```
+rsync mwv@ki-ls09.slac.stanford.edu:/nfs/farm/g/lsst/u1/users/tonyj/and.tar.gz .
+tar xvzf and.tar.gz
+setup -r and_files_0229 astrometry_net_dat
+```
