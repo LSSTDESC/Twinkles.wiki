@@ -60,6 +60,6 @@ $PIPE_TASKS_DIR/bin/imageDifferenceWinter2013.py  output_data_tw --id visit=4901
 
 ![](https://github.com/DarkEnergyScienceCollaboration/Twinkles/blob/master/doc/v495735.jpeg)
 
-## run twinkles with two other images
+## run twinkles with other configuration
 
-![](https://github.com/DarkEnergyScienceCollaboration/Twinkles/blob/master/doc/image.jpeg)
+![](https://github.com/DarkEnergyScienceCollaboration/Twinkles/blob/master/doc/image.png)
